@@ -1,0 +1,19 @@
+payload:
+  - DOMAIN,ms.msgrsvcs.ctsrv.xyz
+  - DOMAIN,conf.msgrsvcs.ctsrv.xyz
+  - DOMAIN,ctas.login.ugnet.xyz
+  - DOMAIN,cts.storage.ugnet.xyz
+  - DOMAIN,ctsvcs.advertising.ugnet.xyz
+  - DOMAIN,ctsvcs.addressbook.ugnet.xyz
+  - DOMAIN,mactivities.msgrsvcs.ctsrv.xyz
+  - DOMAIN,mail.ugnet.xyz
+  - DOMAIN,social.ugnet.xyz
+  - DOMAIN,data.relay.msgrsvcs.ctsrv.xyz
+  - DOMAIN,irc.classicconnect.net
+  - DOMAIN,pp.login.ugnet.xyz
+  - DOMAIN,httpgws.ms.msgrsvcs.ctsrv.xyz
+  - DOMAIN-SUFFIX,classicconnect.net
+  - DOMAIN-SUFFIX,crosstalk.im
+  - DOMAIN-SUFFIX,ugnet.xyz
+  - DOMAIN-SUFFIX,ctsrv.xyz
+  - DOMAIN-KEYWORD,crosstalk
