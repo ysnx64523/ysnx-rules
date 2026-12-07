@@ -1,0 +1,9 @@
+payload:
+  - DOMAIN,login.oscar.nina.chat.xyz
+  - DOMAIN,mconf.escargot.nina.chat
+  - DOMAIN,escargot.chat
+  - DOMAIN,escargot.nina.chat
+  - DOMAIN,nina.chat
+  - DOMAIN,ds.escargot.nina.chat
+  - DOMAIN-KEYWORD,escargot
+  - DOMAIN-KEYWORD,nina

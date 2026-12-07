@@ -13,7 +13,8 @@ payload:
   - DOMAIN,pp.login.ugnet.xyz
   - DOMAIN,httpgws.ms.msgrsvcs.ctsrv.xyz
   - DOMAIN-SUFFIX,classicconnect.net
-  - DOMAIN-SUFFIX,crosstalk.im
+  - DOMAIN,www.crosstalk.im
   - DOMAIN-SUFFIX,ugnet.xyz
+  - DOMAIN,static.ugnet.xyz
   - DOMAIN-SUFFIX,ctsrv.xyz
   - DOMAIN-KEYWORD,crosstalk
