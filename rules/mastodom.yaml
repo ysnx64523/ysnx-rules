@@ -1,3 +1,5 @@
 payload:
 - '.ieji.de'
 - '*.ieji.de'
+- '*.mastodon.social'
+- 'ieji.de'
