@@ -16,5 +16,5 @@ payload:
   - 'www.crosstalk.im'
   - '*.ugnet.xyz'
   - '*.crosstalk.im'
-  - '*.static.ugnet.xyz'
+  - 'static.ugnet.xyz'
   - '*.ctsrv.xyz'

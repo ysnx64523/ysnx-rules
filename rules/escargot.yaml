@@ -4,4 +4,5 @@ payload:
   - '*.escargot.chat'
   - '*.escargot.nina.chat'
   - '*.nina.chat'
+  - 'escargot.chat'
   - 'ds.escargot.nina.chat'
